@@ -1,0 +1,14 @@
+﻿@page
+@model ProductCatalog.Pages.AddEventModel
+
+<form method="post">
+    <input asp-for="NewEvent.Title" placeholder="Título" />
+    <input asp-for="NewEvent.Date" type="date" />
+    <input asp-for="NewEvent.Location" placeholder="Local" />
+    <button type="submit">Salvar</button>
+</form>
+
+@if (Model.Submitted)
+{
+    <p>Evento criado com sucesso!</p>
+}
